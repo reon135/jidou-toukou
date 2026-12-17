@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>自動投稿スキル 使い方</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f2ee;color:#151515;font-family:"Noto Sans JP","Hiragino Sans",sans-serif;-webkit-user-select:none;user-select:none;padding:20px}
+.g{width:100%;max-width:420px;background:#fff;border:1px solid #e2ddd5;border-radius:18px;padding:28px 24px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:#fbe9e4;color:#c8371e}
+h1{font-size:24px;margin:10px 0 6px}p{margin:0 0 14px;font-size:14px;color:#5b574f;line-height:1.7}
+input{width:100%;font:16px "Noto Sans JP",sans-serif;padding:12px 14px;border:1.5px solid #d8d2c8;border-radius:10px;-webkit-user-select:text;user-select:text}
+button{width:100%;margin-top:10px;min-height:50px;border:0;border-radius:12px;background:#6a3fd0;color:#fff;font:700 17px "Noto Sans JP",sans-serif;cursor:pointer}
+.er{min-height:1.5em;margin-top:8px;font-size:13px;color:#c8371e;font-weight:700}
+.cr{margin-top:14px;padding-top:12px;border-top:1px solid #eee;font-size:11.5px;color:#7a756c;line-height:1.7}
+.cr a{color:inherit}
+@media print{body *{display:none}body::after{content:"このページは印刷できません"}}
+</style></head><body>
+<div class="g"><span class="tag">講座生専用</span><h1>自動投稿スキル</h1>
+<p>このページは講座生だけが見られます。講座で案内された合言葉を入れてください。</p>
+<input id="pw" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="合言葉を入力" aria-label="合言葉">
+<button type="button" id="go">ひらく</button><div class="er" id="er" aria-live="polite"></div>
+<div class="cr">© 著作権はレオに属します。講座生以外への共有・転載・複製は禁止です。<br><a href="https://www.threads.com/@nft_web3_reo" target="_blank" rel="noopener">レオのアカウントはこちら（Threads @nft_web3_reo）</a></div></div>
+<script>
+const D={"s": "2fFQHgFsIS5jmnSp7Xz/Ig==", "i": "1rez97yfri+1/jR/", "c": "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"};const SK='jinkaku-auto-gate';
+const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function tryOpen(pw,silent){
+  try{const kw=pw.normalize('NFKC').replace(/\s+/g,'');
+    const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(kw),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:u(D.s),iterations:200000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+    const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u(D.i)},key,u(D.c));
+    try{localStorage.setItem(SK,kw);}catch(e){}
+    const html=new TextDecoder().decode(pt);document.open();document.write(html);document.close();return true;
+  }catch(e){if(!silent){document.getElementById('er').textContent='合言葉がちがいます';document.getElementById('go').textContent='ひらく';}return false;}
+}
+const go=()=>{const v=document.getElementById('pw').value;if(!v.trim())return;document.getElementById('er').textContent='';document.getElementById('go').textContent='確認中…';tryOpen(v,false);};
+document.getElementById('go').addEventListener('click',go);
+document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')go();});
+document.addEventListener('contextmenu',e=>{if(e.target.tagName!=='INPUT')e.preventDefault();});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['s','p','u'].includes((e.key||'').toLowerCase()))e.preventDefault();});
+let saved=null;try{saved=localStorage.getItem(SK);}catch(e){}
+if(saved)tryOpen(saved,true);
+</script></body></html>
